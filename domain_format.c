@@ -2,7 +2,7 @@
 #include <string.h>
 
 int main(void) {
-    const char *domain = "facebook.com";
+    const char *domain = "example.com";
     const char *subdomain = "www";
     char full_domain[256];
 
