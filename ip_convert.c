@@ -1,5 +1,6 @@
-#include<stdio.h>
-#include<arpa/inet.h>
+#include <stdio.h>
+#include <arpa/inet.h>
+#include <netinet/in.h>
 
 int main(void) {
     struct in_addr addr;
